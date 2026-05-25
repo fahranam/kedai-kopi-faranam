@@ -1,0 +1,222 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:#f9f8fa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* FRAME HP */
+.container{
+    width:100%;
+    max-width:390px;
+    height:100vh;
+    max-height:844px;
+    background:linear-gradient(to bottom,#c97be8,#9c4dd8);
+    position:relative;
+    overflow:hidden;
+}
+
+/* BAGIAN ATAS */
+.top{
+    width:100%;
+    height:220px;
+    background:#d89cf0;
+    border-bottom-left-radius:120px;
+    border-bottom-right-radius:120px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    width:90px;
+}
+
+.title{
+    color:white;
+    font-size:35px;
+    font-weight:bold;
+}
+
+.subtitle{
+    color:white;
+    font-size:13px;
+}
+
+/* TENGAH */
+.center{
+    padding:40px 30px;
+    text-align:center;
+    color:white;
+}
+
+.center h1{
+    margin-bottom:30px;
+    color:black;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    margin-bottom:15px;
+    background:#efefef;
+    border-radius:5px;
+    outline:none;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:12px 40px;
+    border-radius:25px;
+    background:#efc8ff;
+    color:black;
+    text-decoration:none;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* MENU */
+.menu-title{
+    text-align:center;
+    color:white;
+    font-size:32px;
+    margin:25px 0;
+    font-weight:bold;
+}
+
+.card{
+    width:90%;
+    margin:15px auto;
+    background:#7f3bb7;
+    border-radius:18px;
+    display:flex;
+    padding:10px;
+    color:white;
+}
+
+.card img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.card-content{
+    margin-left:10px;
+}
+
+.card-content h3{
+    font-size:15px;
+}
+
+.card-content p{
+    font-size:12px;
+}
+
+.price{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+
+/* DETAIL */
+.detail-img{
+    width:90%;
+    margin:20px auto;
+    display:block;
+    border-radius:20px;
+}
+
+.detail-content{
+    color:white;
+    padding:20px;
+}
+
+.detail-content h2{
+    margin-bottom:15px;
+}
+
+.detail-content p{
+    margin-bottom:10px;
+}
+
+/* CHECKOUT */
+.checkout{
+    width:90%;
+    margin:20px auto;
+    background:white;
+    border-radius:20px;
+    padding:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* SUCCESS */
+.check{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    background:#d998f0;
+
+    margin:100px auto 30px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:70px;
+    color:#5b1487;
+}
+
+/* RESPONSIVE HP */
+@media(max-width:500px){
+
+    body{
+        background:white;
+    }
+
+    .container{
+        max-width:100%;
+        height:100vh;
+        border-radius:0;
+    }
+}
+
+.qty-box{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.qty-box button{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    background:#efc8ff;
+    font-size:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.qty-box span{
+    font-size:30px;
+    color:white;
+    font-weight:bold;
+}
+
